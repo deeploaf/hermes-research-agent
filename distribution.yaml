@@ -1,0 +1,18 @@
+name: research-agent
+version: 1.0.0
+description: "Shareable Hermes research assistant profile with source-first web and paper research workflows."
+hermes_requires: ">=0.15.1"
+author: "deeploaf"
+license: "MIT"
+env_requires:
+  - name: OPENROUTER_API_KEY
+    description: "OpenRouter API key for the default model provider. You may switch providers in config.yaml after install."
+    required: true
+distribution_owned:
+  - SOUL.md
+  - config.yaml
+  - skills/
+  - distribution.yaml
+  - cron/
+  - README.md
+  - .env.EXAMPLE
